@@ -4,7 +4,7 @@ const ACT = {
   run: ['Komut çalıştırıyor ⚙️', '⚙️'], web: ['İnternete bakıyor 🌐', '🌐'], other: ['Çalışıyor 💻', '💻'],
 };
 
-export function createLive({ sim, ui, voices }) {
+export function createLive({ sim, ui, voices, chat }) {
   const jobs = new Map(); // ajan kimliği → { task, a }
   let project = null;
   const badge = document.createElement('button');
@@ -70,6 +70,7 @@ export function createLive({ sim, ui, voices }) {
       ev.active.forEach(start);
       setBadge(ev.seen, ev.seen ? '🟢 Claude bağlı' : '⚪ Claude bekleniyor'); return;
     }
+    if (ev.type === 'chat') { chat?.fromClaude(ev); return; }
     setBadge(true, '🟢 Claude bağlı');
     if (ev.type === 'start') start(ev);
     else if (ev.type === 'stop') stop(ev);

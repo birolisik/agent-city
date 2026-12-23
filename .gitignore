@@ -5,3 +5,4 @@ work/*
 .claude/settings.local.json
 .env*
 *.log
+config/local.json

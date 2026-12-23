@@ -6,7 +6,27 @@ A 3D office where your Claude Code agents come to life. Give Claude Code a job: 
 
 ![Agent City](docs/screenshot.jpg)
 
-## Quick start
+## Install with Claude Code
+
+Paste this into Claude Code and it does the rest:
+
+> Install this repo: https://github.com/birolisik/agent-city
+
+It downloads the repo, checks Node.js, asks if you want the city's chat box to start real jobs, and opens the city.
+
+<details>
+<summary>Steps for Claude Code</summary>
+
+1. If you are not inside the repo yet, clone it into a new `agent-city` folder where the user keeps projects. Without Git, download the ZIP from GitHub.
+2. Check `node --version`. If Node.js is missing or older than 18, tell the user and ask before installing it. Nothing else needs installing: do not run `npm install`.
+3. Ask one question: should the chat box inside the city be able to start real jobs? Explain that it is off by default, can write only to `work/`, cannot run commands, and uses the user's Claude quota.
+4. Run `node setup.mjs`, or `node setup.mjs --chat on` only if the user said yes. Fix what it marks `[todo]`. Never sign in for the user: `claude auth login` is theirs to run.
+5. Start the city in the background with `node server.js`. It opens http://localhost:4747. If the port is in use, the city may already be running.
+6. Tell the user how to give the first job: open the `agent-city` folder as a **new** Claude Code session and trust it (agents and hooks load only there), or write in the city's chat if it is on. Mention `start.bat` or `node server.js` for next time.
+
+</details>
+
+## Install by hand
 
 You need [Node.js 18+](https://nodejs.org) and [Claude Code](https://code.claude.com) with your own account. There is nothing else to install.
 
@@ -41,10 +61,26 @@ Claude Code ──hooks──▶ server.js (127.0.0.1:4747) ──live stream─
 - `.claude/settings.json` sends hook events to the local server. If the city is closed, Claude Code keeps working.
 - Walking, chatting, tennis and pool time are simulation. Who is working, on what, and when they finish comes from Claude Code.
 
+## Give jobs from the city's chat
+
+This is off by default. To turn it on:
+
+1. Install the [Claude Code command line](https://code.claude.com/docs/en/setup) and sign in once with `claude auth login`.
+2. Run `node setup.mjs --chat on`.
+3. Refresh the city and write to Alp Bey or Elif. The answer appears in the chat. Type `dur` to stop a job, and `node setup.mjs --chat off` to turn it off.
+
+Jobs started here are more limited than a normal Claude Code session:
+
+- They can create and edit files only under `work/`. They can read the other files in this folder.
+- They cannot run commands, open web pages, or use your personal Claude Code settings and connectors. For jobs that need those, use Claude Code directly.
+- One job runs at a time, for at most 20 minutes.
+- Only the city's own page can start a job. The page cannot turn the feature on; only `setup.mjs` can.
+
 ## Privacy
 
 - The server listens only on your own computer and refuses requests from other websites.
 - Hook events contain your prompts and file contents, so they do reach the local server. It passes only the agent name, a short task title and the kind of tool to the page, and drops the rest. It does not save or log them.
+- If you turn on the chat, your message goes to Claude Code and the answer comes back to the page.
 - Browser voices may be online services, so lines that contain a task title are never sent to them. The title only appears in the speech bubble.
 - Your work with Claude Code goes to Anthropic as usual, under your own account.
 
@@ -52,7 +88,6 @@ Claude Code ──hooks──▶ server.js (127.0.0.1:4747) ──live stream─
 
 - **Usage:** every agent uses your Claude quota. A job usually calls 1 to 4 people. They run on Sonnet; change `model` in the agent files if you like.
 - **Permissions:** the agents follow your normal Claude Code permission settings.
-- **City chat:** the chat box inside the city is only for fun (status, break, tournament). It does not start real work; type jobs in Claude Code.
 - **Language:** the city's interface is in Turkish. You can write to Claude in any language.
 - **Port:** to change 4747, set `PORT` and update the URLs in `.claude/settings.json`.
 

@@ -6,7 +6,15 @@ Claude Code ajanlarının canlandığı 3D bir ofis. Claude Code'a bir iş yazı
 
 ![Ajan Şehri](docs/screenshot.jpg)
 
-## Hızlı başlangıç
+## Claude Code ile kur
+
+Bunu Claude Code'a yapıştır, gerisini o yapar:
+
+> Bu repoyu kur: https://github.com/birolisik/agent-city
+
+Repoyu indirir, Node.js'i kontrol eder, şehirdeki sohbetten iş verebilmek isteyip istemediğini sorar ve şehri açar. Claude Code'un izleyeceği adımlar [CLAUDE.md](CLAUDE.md) dosyasında.
+
+## Elle kur
 
 [Node.js 18+](https://nodejs.org) ve kendi hesabınla [Claude Code](https://code.claude.com) gerekiyor. Başka bir şey kurmuyorsun.
 
@@ -41,10 +49,26 @@ Claude Code ──hook──▶ server.js (127.0.0.1:4747) ──canlı akış�
 - `.claude/settings.json`, hook (Claude Code'un her adımda gönderdiği bildirim) olaylarını yerel sunucuya yollar. Şehir kapalıysa Claude Code çalışmaya devam eder.
 - Yürüyüş, sohbet, tenis ve havuz simülasyondur. Kimin, hangi işte çalıştığı ve ne zaman bitirdiği Claude Code'dan gelir.
 
+## Şehirdeki sohbetten iş ver
+
+Bu özellik kapalı gelir. Açmak için:
+
+1. [Claude Code komut satırını](https://code.claude.com/docs/en/setup) kur ve bir kez `claude auth login` ile giriş yap.
+2. `node setup.mjs --chat on` çalıştır.
+3. Şehri yenile, Alp Bey'e ya da Elif'e yaz. Cevap sohbette görünür. İşi durdurmak için `dur` yaz, özelliği kapatmak için `node setup.mjs --chat off` çalıştır.
+
+Buradan başlayan işler normal bir Claude Code oturumundan daha kısıtlıdır:
+
+- Yalnız `work/` klasöründe dosya oluşturup düzenler. Bu klasördeki diğer dosyaları okuyabilir.
+- Komut çalıştıramaz, web sayfası açamaz, kişisel Claude Code ayarlarını ve bağlayıcılarını kullanamaz. Bunları isteyen işleri doğrudan Claude Code'a yaz.
+- Aynı anda tek iş, en fazla 20 dakika çalışır.
+- İşi yalnız şehrin kendi sayfası başlatabilir. Sayfa bu özelliği açamaz, yalnız `setup.mjs` açabilir.
+
 ## Gizlilik
 
 - Sunucu yalnız kendi bilgisayarında çalışır, başka sitelerden gelen istekleri reddeder.
 - Hook olaylarının içinde yazdıkların ve dosya içerikleri de bulunur, yani bunlar yerel sunucuya ulaşır. Sunucu sayfaya yalnız ajanın adını, kısa iş başlığını ve araç türünü geçirir, gerisini atar. Hiçbirini kaydetmez.
+- Sohbeti açarsan mesajın Claude Code'a gider, cevabı sayfaya döner.
 - Tarayıcı sesleri çevrimiçi olabilir. Bu yüzden iş başlığı geçen cümleler onlara gönderilmez, yalnız konuşma baloncuğunda görünür.
 - Claude Code ile yaptığın iş, her zamanki gibi kendi hesabınla Anthropic'e gider.
 
@@ -52,7 +76,6 @@ Claude Code ──hook──▶ server.js (127.0.0.1:4747) ──canlı akış�
 
 - **Kullanım:** her ajan senin Claude kotandan harcar. Bir iş genelde 1–4 kişi çağırır. Sonnet ile çalışırlar; istersen ajan dosyalarındaki `model` satırını değiştir.
 - **İzinler:** ajanlar senin normal Claude Code izin ayarlarına uyar.
-- **Şehir içi sohbet:** şehirdeki sohbet kutusu eğlence içindir (durum, mola, turnuva). Gerçek iş başlatmaz; işi Claude Code'a yaz.
 - **Dil:** şehrin arayüzü Türkçe.
 - **Port:** 4747'yi değiştirmek için `PORT` değişkenini ayarla ve `.claude/settings.json` içindeki adresleri güncelle.
 

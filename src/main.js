@@ -75,8 +75,8 @@ async function boot() {
   const stage = createCreatureStage(scene.scene);
   ui = createUI({ sim, scene, model, cfg, sfx, actions, stage, voices });
   sim.hooks.log = ui.addFeed; ui.setSpeed(2);
-  createChat({ sim, scene, ui, voices, llmOn: !!ayarlar.llm?.enabled });
-  const live = createLive({ sim, ui, voices });
+  const chat = createChat({ sim, scene, ui, voices, llmOn: !!ayarlar.llm?.enabled });
+  const live = createLive({ sim, ui, voices, chat });
 
   const synced = new Map(); // id → {swing, emote ...}
   function resetVisuals() { for (const [, st] of synced) { st.sw = 0; } for (const c of scene.characters.values()) c.root.visible = false; }

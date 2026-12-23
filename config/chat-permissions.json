@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Agent", "Edit(work/**)"],
+    "deny": ["Bash", "PowerShell", "Monitor", "WebFetch", "WebSearch", "mcp__*", "Edit(work/**/.claude/**)", "Read(.env)", "Read(.env.*)"]
+  }
+}

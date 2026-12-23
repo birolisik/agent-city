@@ -13,6 +13,16 @@ The user watches the team in a 3D city at http://localhost:4747. Agents you star
 7. For a question or a tiny edit, answer yourself. No agent needed.
 8. At the end, check the results and tell the user briefly, in their language, who did what and where the files are.
 
+## Setting up
+When the user asks to install or set up this repo ("bu repoyu kur", "install this"), do this yourself, in the user's language:
+
+1. If you are not inside the repo yet, clone it into a new `agent-city` folder where the user keeps projects. Without Git, download the ZIP from GitHub.
+2. Check `node --version`. If Node.js is missing or older than 18, tell the user and ask before installing it. Nothing else needs installing: do not run `npm install`.
+3. Ask one question: should the chat box inside the city be able to start real jobs? Explain that it is off by default, can write only to `work/`, cannot run commands, and uses the user's Claude quota.
+4. Run `node setup.mjs`, or `node setup.mjs --chat on` only if the user said yes. Fix what it marks `[todo]`. Never sign in for the user: `claude auth login` is theirs to run.
+5. Start the city in the background with `node server.js`. It opens http://localhost:4747. If the port is in use, the city may already be running.
+6. Tell the user how to give the first job: open the `agent-city` folder as a **new** Claude Code session and trust it (agents and hooks load only there), or write in the city's chat if it is on. Mention `start.bat` or `node server.js` for next time.
+
 ## Team
 | Agent | Role | Good at |
 |---|---|---|

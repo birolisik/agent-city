@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { exec } from 'node:child_process';
+import { findClaude, runChat } from './claude-cli.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -119,6 +120,23 @@ function onHook(h) {
 }
 setInterval(() => { for (const a of [...active.values()]) if (Date.now() - a.at > STALE_MS) endAgent(a.id); for (const c of clients) c.write(': ping\n\n'); }, 20_000).unref();
 
+// ---------- city chat → Claude Code (off unless turned on with: node setup.mjs --chat on) ----------
+// Read from disk each time, and only setup.mjs writes it: the page itself can never turn this on.
+const chatOn = () => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'local.json'), 'utf8')).chat === true; } catch { return false; } };
+let job = null, chatSession = null;
+function startChat(text) {
+  const bin = findClaude(); if (!bin) return 'missing';
+  const j = job = runChat({ bin, root: ROOT, text, sessionId: chatSession });
+  emit({ type: 'chat', state: 'start' });
+  j.done.then((r) => {
+    job = null; chatSession = r.ok ? r.sessionId : null;
+    emit(r.ok ? { type: 'chat', state: 'done', text: r.text.slice(0, 3000) } : { type: 'chat', state: 'error', reason: j.stopped ? 'stopped' : r.reason });
+  });
+  return null;
+}
+process.on('exit', () => job?.stop());
+for (const sig of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(sig, () => process.exit(0));
+
 // Other websites must not reach this server through the browser (DNS rebinding, cross-site POST).
 const LOCAL = /^(localhost|127\.0\.0\.1)(:\d+)?$/;
 function trusted(req) {
@@ -137,6 +155,18 @@ const server = http.createServer(async (req, res) => {
       if (!/^application\/json/i.test(req.headers['content-type'] || '')) return send(res, 415, '');
       try { onHook(JSON.parse(await readBody(req, 50_000_000))); } catch { /* a broken event must never disturb Claude */ }
       res.writeHead(200); return res.end(); // empty body: the hook changes nothing in Claude Code
+    }
+    if (p === '/api/chat' && req.method === 'GET') return send(res, 200, { on: chatOn(), busy: !!job });
+    if (p === '/api/chat' && req.method === 'POST') {
+      if (!req.headers.origin || !/^application\/json/i.test(req.headers['content-type'] || '')) return send(res, 403, { error: 'forbidden' });
+      if (!chatOn()) return send(res, 403, { error: 'off' });
+      let b; try { b = JSON.parse(await readBody(req, 50_000)); } catch { return send(res, 400, { error: 'bad' }); }
+      if (b.stop === true) { if (job) { job.stopped = true; job.stop(); } return send(res, 200, { ok: true }); }
+      const text = typeof b.text === 'string' ? b.text.trim().slice(0, 4000) : '';
+      if (!text) return send(res, 400, { error: 'bad' });
+      if (job) return send(res, 409, { error: 'busy' });
+      const error = startChat(text);
+      return error ? send(res, 503, { error }) : send(res, 202, { ok: true });
     }
     if (p === '/api/live') {
       res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive' });

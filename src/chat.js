@@ -134,11 +134,42 @@ export function createChat({ sim, scene, ui, voices, llmOn }) {
     return null;
   }
 
+  // ---------- gerçek iş: sohbet → server.js → Claude Code (yalnız setup.mjs ile açıldıysa) ----------
+  const WHY = {
+    off: 'Sohbetten iş verme kapalı. Açmak için terminalde: node setup.mjs --chat on. İstersen işi Claude Code\'a da yazabilirsin.',
+    busy: 'Ekip hâlâ önceki işte. Bitince haber veririm; durdurmak için "dur" yaz.',
+    missing: 'Bu bilgisayarda Claude Code komut satırı bulunamadı. Kurduktan sonra tekrar yaz.',
+    login: 'Claude Code\'a giriş yapılmamış. Terminalde "claude auth login" yaz, girişten sonra tekrar dene.',
+    timeout: 'İş 20 dakikayı geçti, durdurdum.', stopped: 'Tamam, işi durdurdum.', start: 'Claude Code başlatılamadı.',
+  };
+  const elif = () => sim.assistant;
+  let working = false, enabled = false;
+  const post = (body) => fetch('api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  async function askClaude(text) {
+    try {
+      const r = await post({ text }); if (r.ok) { enabled = true; return; }
+      const j = await r.json().catch(() => ({})); reply(elif(), WHY[j.error] || 'İş başlatılamadı.');
+    } catch { reply(elif(), 'Şehrin sunucusu kapalı. start.bat ile yeniden aç.'); }
+  }
+  function fromClaude(ev) {
+    working = ev.state === 'start'; const e = elif();
+    if (ev.state === 'start') { reply(e, 'Aldım, hemen bakıyorum!'); return; }
+    if (ev.state === 'error') { reply(e, WHY[ev.reason] || 'İş tamamlanamadı. Aynı işi Claude Code\'da deneyebilirsin.'); return; }
+    add(e.name, ev.text); // cevap yalnız yazılı: tarayıcının çevrimiçi sesine gitmez
+    if (e.present) e.bubble = { text: 'Cevabım sohbette 💬', until: sim.sec + 5 };
+  }
+
   async function send(text) {
     const id = to.value; const a = sim.agents.get(id); if (!a || !text.trim()) return;
     add('Sen', text, true);
     if (!a.present && !(a.role === 'ceo' || a.role === 'asistan')) { add('Sistem', `${a.name} şu an ofiste değil.`); return; }
     const t = norm(text);
+    if (sim.live && (a.role === 'ceo' || a.role === 'asistan')) {
+      if (working && ['dur', 'durdur', 'iptal'].includes(t)) { post({ stop: true }).catch(() => {}); return; }
+      const play = t.split(' ').length <= 3 && !(enabled && has(t, 'yap', 'yaz', 'hazırla', 'tasarla', 'oluştur', 'proje', 'acil', 'iş')) && rules(a, t); // kısa şehir komutları şehirde kalır
+      if (!play) { askClaude(text.trim()); return; }
+      setTimeout(() => reply(a, play), 500); return;
+    }
     const r = rules(a, t);
     if (r && typeof r === 'object') { setTimeout(() => { reply(a, r.text); if (r.act) r.act(); if (r.after) waitVoice(r.after, 2500); }, 500); return; }
     if (r) { setTimeout(() => reply(a, r), 500); return; }
@@ -149,11 +180,12 @@ export function createChat({ sim, scene, ui, voices, llmOn }) {
         const j = await res.json(); if (j.metin) { reply(a, j.metin.slice(0, 200)); return; }
       } catch { /* şablona düş */ }
     }
-    if (sim.live) { reply(a, 'Bu sohbet gerçek iş başlatmıyor. İşi Claude Code\'da, bu klasörde yaz; ekip hemen masaya koşar. Burada "durum", "mola", "turnuva", "havuz" diyebilirsin.'); return; }
+    if (sim.live) { reply(a, 'İş vermek için yukarıdan Elif\'i ya da Alp Bey\'i seç.'); return; }
     reply(a, a.role === 'ceo' ? 'Not aldım. Şunları hemen yapabilirim: yeni proje, acil iş, durum, toplantı, herkes molaya, turnuva, havuz.' : 'Anladım, not aldım! İstersen "durum", "mola", "tenis" gibi şeyler söyleyebilirsin.');
   }
   root.querySelector('#chForm').addEventListener('submit', (e) => { e.preventDefault(); const v = input.value; input.value = ''; send(v); });
   input.addEventListener('keydown', (e) => e.stopPropagation());
-  add('Sistem', `CEO ${sim.ceo?.name || ''} ile buradan konuşabilirsin. Örnek: ${sim.live ? '' : '"yeni proje başlat", '}"durum ne?", "herkes molaya", "turnuva yapalım".${sim.live ? ' Gerçek iş vermek için bu klasörü Claude Code\'da açıp oraya yaz.' : ''}`);
-  return { send };
+  add('Sistem', `CEO ${sim.ceo?.name || ''} ile buradan konuşabilirsin. Örnek: ${sim.live ? '' : '"yeni proje başlat", '}"durum ne?", "herkes molaya", "turnuva yapalım".${sim.live ? ' İş vermek için ne istediğini yaz.' : ''}`);
+  if (sim.live) fetch('api/chat').then((r) => r.json()).then((s) => { working = !!s.busy; enabled = !!s.on; if (!s.on) add('Sistem', WHY.off); }).catch(() => {});
+  return { send, fromClaude };
 }
