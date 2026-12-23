@@ -52,6 +52,7 @@ Claude Code ──hooks──▶ server.js (127.0.0.1:4747) ──live stream─
 
 - **Usage:** every agent uses your Claude quota. A job usually calls 1 to 4 people. They run on Sonnet; change `model` in the agent files if you like.
 - **Permissions:** the agents follow your normal Claude Code permission settings.
+- **City chat:** the chat box inside the city is only for fun (status, break, tournament). It does not start real work; type jobs in Claude Code.
 - **Language:** the city's interface is in Turkish. You can write to Claude in any language.
 - **Port:** to change 4747, set `PORT` and update the URLs in `.claude/settings.json`.
 

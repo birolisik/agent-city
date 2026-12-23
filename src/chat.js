@@ -149,6 +149,7 @@ export function createChat({ sim, scene, ui, voices, llmOn }) {
         const j = await res.json(); if (j.metin) { reply(a, j.metin.slice(0, 200)); return; }
       } catch { /* şablona düş */ }
     }
+    if (sim.live) { reply(a, 'Bu sohbet gerçek iş başlatmıyor. İşi Claude Code\'da, bu klasörde yaz; ekip hemen masaya koşar. Burada "durum", "mola", "turnuva", "havuz" diyebilirsin.'); return; }
     reply(a, a.role === 'ceo' ? 'Not aldım. Şunları hemen yapabilirim: yeni proje, acil iş, durum, toplantı, herkes molaya, turnuva, havuz.' : 'Anladım, not aldım! İstersen "durum", "mola", "tenis" gibi şeyler söyleyebilirsin.');
   }
   root.querySelector('#chForm').addEventListener('submit', (e) => { e.preventDefault(); const v = input.value; input.value = ''; send(v); });

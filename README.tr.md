@@ -52,6 +52,7 @@ Claude Code ──hook──▶ server.js (127.0.0.1:4747) ──canlı akış�
 
 - **Kullanım:** her ajan senin Claude kotandan harcar. Bir iş genelde 1–4 kişi çağırır. Sonnet ile çalışırlar; istersen ajan dosyalarındaki `model` satırını değiştir.
 - **İzinler:** ajanlar senin normal Claude Code izin ayarlarına uyar.
+- **Şehir içi sohbet:** şehirdeki sohbet kutusu eğlence içindir (durum, mola, turnuva). Gerçek iş başlatmaz; işi Claude Code'a yaz.
 - **Dil:** şehrin arayüzü Türkçe.
 - **Port:** 4747'yi değiştirmek için `PORT` değişkenini ayarla ve `.claude/settings.json` içindeki adresleri güncelle.
 
