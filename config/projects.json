@@ -1,0 +1,214 @@
+{
+ "projeler": [
+  {
+   "ad": "Mobil uygulama",
+   "ikon": "📱",
+   "gorevler": [
+    {
+     "baslik": "Arayüz tasarımı",
+     "dept": "tasarim",
+     "sure": 110
+    },
+    {
+     "baslik": "Backend API",
+     "dept": "yazilim",
+     "sure": 150
+    },
+    {
+     "baslik": "Mobil arayüz kodu",
+     "dept": "yazilim",
+     "sure": 130,
+     "bagimli": [
+      0
+     ]
+    },
+    {
+     "baslik": "Lansman kampanyası",
+     "dept": "pazarlama",
+     "sure": 100,
+     "bagimli": [
+      0
+     ]
+    }
+   ],
+   "otomatik": false
+  },
+  {
+   "ad": "Yaz kampanyası",
+   "ikon": "🌞",
+   "gorevler": [
+    {
+     "baslik": "Kampanya stratejisi",
+     "dept": "pazarlama",
+     "sure": 90
+    },
+    {
+     "baslik": "Afiş ve görseller",
+     "dept": "tasarim",
+     "sure": 100,
+     "bagimli": [
+      0
+     ]
+    },
+    {
+     "baslik": "Açılış sayfası",
+     "dept": "yazilim",
+     "sure": 120,
+     "bagimli": [
+      1
+     ]
+    },
+    {
+     "baslik": "Sosyal medya takvimi",
+     "dept": "pazarlama",
+     "sure": 80,
+     "bagimli": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Müşteri portalı yenileme",
+   "ikon": "🧩",
+   "gorevler": [
+    {
+     "baslik": "Kullanıcı akışları",
+     "dept": "tasarim",
+     "sure": 80
+    },
+    {
+     "baslik": "Giriş sistemi",
+     "dept": "yazilim",
+     "sure": 110
+    },
+    {
+     "baslik": "Raporlama ekranı",
+     "dept": "yazilim",
+     "sure": 120,
+     "bagimli": [
+      0
+     ]
+    },
+    {
+     "baslik": "Duyuru e-postası",
+     "dept": "pazarlama",
+     "sure": 60,
+     "bagimli": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Yıllık faaliyet raporu",
+   "ikon": "📊",
+   "gorevler": [
+    {
+     "baslik": "Veri toplama",
+     "dept": "yazilim",
+     "sure": 90
+    },
+    {
+     "baslik": "Rapor tasarımı",
+     "dept": "tasarim",
+     "sure": 110,
+     "bagimli": [
+      0
+     ]
+    },
+    {
+     "baslik": "Basın bülteni",
+     "dept": "pazarlama",
+     "sure": 70,
+     "bagimli": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Yeni web sitesi",
+   "ikon": "🌐",
+   "gorevler": [
+    {
+     "baslik": "Marka rengi ve logo",
+     "dept": "tasarim",
+     "sure": 90
+    },
+    {
+     "baslik": "Ön yüz geliştirme",
+     "dept": "yazilim",
+     "sure": 140,
+     "bagimli": [
+      0
+     ]
+    },
+    {
+     "baslik": "İçerik yazımı",
+     "dept": "pazarlama",
+     "sure": 100
+    },
+    {
+     "baslik": "Yayına alma testi",
+     "dept": "yazilim",
+     "sure": 60,
+     "bagimli": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "acil": [
+  {
+   "ad": "ACİL: Sunucu kesintisi",
+   "ikon": "🚨",
+   "acil": true,
+   "gorevler": [
+    {
+     "baslik": "Hata kaydı analizi",
+     "dept": "yazilim",
+     "sure": 60
+    },
+    {
+     "baslik": "Müşteri duyurusu",
+     "dept": "pazarlama",
+     "sure": 40
+    },
+    {
+     "baslik": "Düzeltme yayını",
+     "dept": "yazilim",
+     "sure": 70,
+     "bagimli": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "ACİL: Yatırımcı sunumu",
+   "ikon": "🚨",
+   "acil": true,
+   "gorevler": [
+    {
+     "baslik": "Sunum slaytları",
+     "dept": "tasarim",
+     "sure": 70
+    },
+    {
+     "baslik": "Rakam özeti",
+     "dept": "pazarlama",
+     "sure": 50
+    },
+    {
+     "baslik": "Demo hazırlığı",
+     "dept": "yazilim",
+     "sure": 60
+    }
+   ]
+  }
+ ]
+}

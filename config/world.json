@@ -1,0 +1,1385 @@
+{
+ "genislik": 50,
+ "yukseklik": 44,
+ "kaldirim": [
+  [
+   0,
+   11,
+   50,
+   4
+  ],
+  [
+   0,
+   15,
+   1,
+   10
+  ],
+  [
+   0,
+   24,
+   41,
+   1
+  ],
+  [
+   39,
+   15,
+   2,
+   10
+  ],
+  [
+   26,
+   25,
+   2,
+   9
+  ],
+  [
+   33,
+   25,
+   2,
+   10
+  ]
+ ],
+ "odalar": [
+  {
+   "id": "ceo",
+   "ad": "CEO Ofisi",
+   "ikon": "👔",
+   "tur": "ic",
+   "rect": [
+    1,
+    1,
+    12,
+    10
+   ],
+   "kapi": [
+    [
+     6,
+     10
+    ],
+    [
+     7,
+     10
+    ]
+   ],
+   "zemin": "#e9c9a0",
+   "desen": "tahta",
+   "duvar": "#f6e7cf",
+   "seri": "#b5651d"
+  },
+  {
+   "id": "asistan",
+   "ad": "Asistan Odası",
+   "ikon": "📋",
+   "tur": "ic",
+   "rect": [
+    12,
+    1,
+    6,
+    10
+   ],
+   "kapi": [
+    [
+     14,
+     10
+    ],
+    [
+     15,
+     10
+    ]
+   ],
+   "zemin": "#f6d3e0",
+   "desen": "hali",
+   "duvar": "#fde8f0",
+   "seri": "#d6609a"
+  },
+  {
+   "id": "yazilim",
+   "ad": "Yazılım",
+   "ikon": "💻",
+   "tur": "ic",
+   "rect": [
+    17,
+    1,
+    11,
+    10
+   ],
+   "kapi": [
+    [
+     22,
+     10
+    ],
+    [
+     23,
+     10
+    ]
+   ],
+   "zemin": "#cdeedd",
+   "desen": "hali",
+   "duvar": "#e4f7ec",
+   "seri": "#2fae7b"
+  },
+  {
+   "id": "tasarim",
+   "ad": "Tasarım",
+   "ikon": "🎨",
+   "tur": "ic",
+   "rect": [
+    27,
+    1,
+    11,
+    10
+   ],
+   "kapi": [
+    [
+     32,
+     10
+    ],
+    [
+     33,
+     10
+    ]
+   ],
+   "zemin": "#e0d4f5",
+   "desen": "hali",
+   "duvar": "#f0e9fb",
+   "seri": "#8d63d4"
+  },
+  {
+   "id": "pazarlama",
+   "ad": "Pazarlama",
+   "ikon": "📣",
+   "tur": "ic",
+   "rect": [
+    37,
+    1,
+    12,
+    10
+   ],
+   "kapi": [
+    [
+     42,
+     10
+    ],
+    [
+     43,
+     10
+    ]
+   ],
+   "zemin": "#fbd9c0",
+   "desen": "hali",
+   "duvar": "#fdeadb",
+   "seri": "#ee8a3c"
+  },
+  {
+   "id": "toplanti",
+   "ad": "Toplantı Odası",
+   "ikon": "🤝",
+   "tur": "ic",
+   "rect": [
+    1,
+    15,
+    11,
+    9
+   ],
+   "kapi": [
+    [
+     5,
+     15
+    ],
+    [
+     6,
+     15
+    ]
+   ],
+   "zemin": "#d3e6f7",
+   "desen": "tahta",
+   "duvar": "#e7f1fb",
+   "seri": "#4f8fd6"
+  },
+  {
+   "id": "kafe",
+   "ad": "Kafe",
+   "ikon": "☕",
+   "tur": "ic",
+   "rect": [
+    11,
+    15,
+    10,
+    9
+   ],
+   "kapi": [
+    [
+     15,
+     15
+    ],
+    [
+     16,
+     15
+    ]
+   ],
+   "zemin": "#fdeeb5",
+   "desen": "fayans",
+   "duvar": "#fff6d4",
+   "seri": "#d9a521"
+  },
+  {
+   "id": "gym",
+   "ad": "Gym",
+   "ikon": "🏋️",
+   "tur": "ic",
+   "rect": [
+    20,
+    15,
+    11,
+    9
+   ],
+   "kapi": [
+    [
+     25,
+     15
+    ],
+    [
+     26,
+     15
+    ]
+   ],
+   "zemin": "#d2d9e6",
+   "desen": "kauçuk",
+   "duvar": "#e6eaf2",
+   "seri": "#5d6b8a"
+  },
+  {
+   "id": "masatenisi",
+   "ad": "Masa Tenisi",
+   "ikon": "🏓",
+   "tur": "ic",
+   "rect": [
+    30,
+    15,
+    9,
+    9
+   ],
+   "kapi": [
+    [
+     34,
+     15
+    ],
+    [
+     35,
+     15
+    ]
+   ],
+   "zemin": "#cfe8c4",
+   "desen": "fayans",
+   "duvar": "#e3f3dc",
+   "seri": "#4aa04a"
+  },
+  {
+   "id": "havuz",
+   "ad": "Havuz",
+   "ikon": "🏊",
+   "tur": "cit",
+   "rect": [
+    1,
+    25,
+    19,
+    10
+   ],
+   "kapi": [
+    [
+     9,
+     25
+    ],
+    [
+     10,
+     25
+    ]
+   ],
+   "zemin": "#e8f1f4",
+   "desen": "tas",
+   "duvar": "#ffffff",
+   "seri": "#2bb3d6"
+  },
+  {
+   "id": "tenis",
+   "ad": "Tenis Kortu",
+   "ikon": "🎾",
+   "tur": "cit",
+   "rect": [
+    41,
+    15,
+    9,
+    15
+   ],
+   "kapi": [
+    [
+     41,
+     21
+    ],
+    [
+     41,
+     22
+    ]
+   ],
+   "zemin": "#6bb06b",
+   "desen": "kort",
+   "duvar": "#2f6b3a",
+   "seri": "#7bc043"
+  },
+  {
+   "id": "arena",
+   "tur": "cit",
+   "rect": [
+    20,
+    35,
+    29,
+    9
+   ],
+   "kapi": [
+    [
+     33,
+     35
+    ],
+    [
+     34,
+     35
+    ]
+   ],
+   "zemin": "#e3d3ae",
+   "duvar": "#33406a",
+   "seri": "#ff7a45",
+   "desen": "arena",
+   "ad": "Yaratık Arenası",
+   "ikon": "⚔️"
+  }
+ ],
+ "esyalar": [
+  {
+   "t": "ceoDesk",
+   "x": 7,
+   "z": 3,
+   "rot": 0,
+   "id": "ceo-masa"
+  },
+  {
+   "t": "sofa",
+   "x": 3,
+   "z": 6,
+   "rot": 90
+  },
+  {
+   "t": "bookshelf",
+   "x": 4,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "bookshelf",
+   "x": 8,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 2,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 11,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 2,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 11,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "rug",
+   "x": 0,
+   "z": 0,
+   "rot": 0,
+   "rect": [
+    5,
+    5,
+    6,
+    3
+   ],
+   "renk": "#c94f5d"
+  },
+  {
+   "t": "lampMasa",
+   "x": 10,
+   "z": 5,
+   "rot": 0
+  },
+  {
+   "t": "asstDesk",
+   "x": 14,
+   "z": 3,
+   "rot": 0,
+   "id": "asistan-masa"
+  },
+  {
+   "t": "wb2",
+   "x": 15,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 13,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 16,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 13,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "desk",
+   "x": 19,
+   "z": 3,
+   "rot": 0,
+   "id": "yazilim-1",
+   "dept": "yazilim"
+  },
+  {
+   "t": "desk",
+   "x": 22,
+   "z": 3,
+   "rot": 0,
+   "id": "yazilim-2",
+   "dept": "yazilim"
+  },
+  {
+   "t": "desk",
+   "x": 25,
+   "z": 3,
+   "rot": 0,
+   "id": "yazilim-3",
+   "dept": "yazilim"
+  },
+  {
+   "t": "desk",
+   "x": 19,
+   "z": 6,
+   "rot": 0,
+   "id": "yazilim-4",
+   "dept": "yazilim"
+  },
+  {
+   "t": "desk",
+   "x": 22,
+   "z": 6,
+   "rot": 0,
+   "id": "yazilim-5",
+   "dept": "yazilim"
+  },
+  {
+   "t": "desk",
+   "x": 25,
+   "z": 6,
+   "rot": 0,
+   "id": "yazilim-6",
+   "dept": "yazilim"
+  },
+  {
+   "t": "wb2",
+   "x": 24,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 18,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 26,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 18,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 26,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "desk",
+   "x": 29,
+   "z": 3,
+   "rot": 0,
+   "id": "tasarim-1",
+   "dept": "tasarim"
+  },
+  {
+   "t": "desk",
+   "x": 32,
+   "z": 3,
+   "rot": 0,
+   "id": "tasarim-2",
+   "dept": "tasarim"
+  },
+  {
+   "t": "desk",
+   "x": 35,
+   "z": 3,
+   "rot": 0,
+   "id": "tasarim-3",
+   "dept": "tasarim"
+  },
+  {
+   "t": "desk",
+   "x": 29,
+   "z": 6,
+   "rot": 0,
+   "id": "tasarim-4",
+   "dept": "tasarim"
+  },
+  {
+   "t": "desk",
+   "x": 32,
+   "z": 6,
+   "rot": 0,
+   "id": "tasarim-5",
+   "dept": "tasarim"
+  },
+  {
+   "t": "desk",
+   "x": 35,
+   "z": 6,
+   "rot": 0,
+   "id": "tasarim-6",
+   "dept": "tasarim"
+  },
+  {
+   "t": "wb2",
+   "x": 34,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 28,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 36,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 28,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 36,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "desk",
+   "x": 39,
+   "z": 3,
+   "rot": 0,
+   "id": "pazarlama-1",
+   "dept": "pazarlama"
+  },
+  {
+   "t": "desk",
+   "x": 42,
+   "z": 3,
+   "rot": 0,
+   "id": "pazarlama-2",
+   "dept": "pazarlama"
+  },
+  {
+   "t": "desk",
+   "x": 45,
+   "z": 3,
+   "rot": 0,
+   "id": "pazarlama-3",
+   "dept": "pazarlama"
+  },
+  {
+   "t": "desk",
+   "x": 39,
+   "z": 6,
+   "rot": 0,
+   "id": "pazarlama-4",
+   "dept": "pazarlama"
+  },
+  {
+   "t": "desk",
+   "x": 42,
+   "z": 6,
+   "rot": 0,
+   "id": "pazarlama-5",
+   "dept": "pazarlama"
+  },
+  {
+   "t": "desk",
+   "x": 45,
+   "z": 6,
+   "rot": 0,
+   "id": "pazarlama-6",
+   "dept": "pazarlama"
+  },
+  {
+   "t": "wb2",
+   "x": 44,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 38,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 47,
+   "z": 2,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 38,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 47,
+   "z": 9,
+   "rot": 0
+  },
+  {
+   "t": "meetingTable",
+   "x": 6,
+   "z": 18,
+   "rot": 0,
+   "id": "toplanti-masa"
+  },
+  {
+   "t": "wb2",
+   "x": 9,
+   "z": 16,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 2,
+   "z": 16,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 10,
+   "z": 22,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 2,
+   "z": 22,
+   "rot": 0
+  },
+  {
+   "t": "cafeCounter",
+   "x": 15,
+   "z": 21,
+   "rot": 0
+  },
+  {
+   "t": "cafeTable",
+   "x": 13,
+   "z": 18,
+   "rot": 0
+  },
+  {
+   "t": "cafeTable",
+   "x": 17,
+   "z": 18,
+   "rot": 0
+  },
+  {
+   "t": "cafeTable",
+   "x": 18,
+   "z": 20,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 12,
+   "z": 16,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 19,
+   "z": 16,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 12,
+   "z": 22,
+   "rot": 0
+  },
+  {
+   "t": "treadmill",
+   "x": 22,
+   "z": 17,
+   "rot": 0
+  },
+  {
+   "t": "treadmill",
+   "x": 24,
+   "z": 17,
+   "rot": 0
+  },
+  {
+   "t": "treadmill",
+   "x": 27,
+   "z": 17,
+   "rot": 0
+  },
+  {
+   "t": "treadmill",
+   "x": 29,
+   "z": 17,
+   "rot": 0
+  },
+  {
+   "t": "weightStation",
+   "x": 23,
+   "z": 20,
+   "rot": 0
+  },
+  {
+   "t": "weightStation",
+   "x": 25,
+   "z": 20,
+   "rot": 0
+  },
+  {
+   "t": "weightStation",
+   "x": 27,
+   "z": 20,
+   "rot": 0
+  },
+  {
+   "t": "rack",
+   "x": 22,
+   "z": 22,
+   "rot": 0
+  },
+  {
+   "t": "rack",
+   "x": 26,
+   "z": 22,
+   "rot": 0
+  },
+  {
+   "t": "mat",
+   "x": 29,
+   "z": 20,
+   "rot": 0
+  },
+  {
+   "t": "mat",
+   "x": 29,
+   "z": 21,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 21,
+   "z": 16,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 29,
+   "z": 22,
+   "rot": 0
+  },
+  {
+   "t": "ppTable",
+   "x": 32,
+   "z": 18,
+   "rot": 0,
+   "pair": "pp1"
+  },
+  {
+   "t": "ppTable",
+   "x": 35,
+   "z": 18,
+   "rot": 0,
+   "pair": "pp2"
+  },
+  {
+   "t": "bench",
+   "x": 31,
+   "z": 21,
+   "rot": 0
+  },
+  {
+   "t": "bench",
+   "x": 37,
+   "z": 22,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 31,
+   "z": 16,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 37,
+   "z": 16,
+   "rot": 0
+  },
+  {
+   "t": "pool",
+   "x": 0,
+   "z": 0,
+   "rot": 0,
+   "rect": [
+    4,
+    28,
+    12,
+    5
+   ]
+  },
+  {
+   "t": "lounger",
+   "x": 17,
+   "z": 27,
+   "rot": 90
+  },
+  {
+   "t": "lounger",
+   "x": 17,
+   "z": 29,
+   "rot": 90
+  },
+  {
+   "t": "lounger",
+   "x": 17,
+   "z": 31,
+   "rot": 90
+  },
+  {
+   "t": "lounger",
+   "x": 2,
+   "z": 28,
+   "rot": 90
+  },
+  {
+   "t": "lounger",
+   "x": 2,
+   "z": 31,
+   "rot": 90
+  },
+  {
+   "t": "parasol",
+   "x": 18,
+   "z": 28,
+   "rot": 0
+  },
+  {
+   "t": "parasol",
+   "x": 18,
+   "z": 30,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 2,
+   "z": 26,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 18,
+   "z": 33,
+   "rot": 0
+  },
+  {
+   "t": "plant",
+   "x": 2,
+   "z": 33,
+   "rot": 0
+  },
+  {
+   "t": "tennisCourt",
+   "x": 45,
+   "z": 22,
+   "rot": 0,
+   "rect": [
+    42,
+    16,
+    7,
+    13
+   ],
+   "pair": "t1"
+  },
+  {
+   "t": "bench",
+   "x": 40,
+   "z": 19,
+   "rot": 270
+  },
+  {
+   "t": "bench",
+   "x": 40,
+   "z": 22,
+   "rot": 270
+  },
+  {
+   "t": "fountain",
+   "x": 24,
+   "z": 12,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 3,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 9,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 12,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 19,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 23,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 28,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 32,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 38,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 44,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 47,
+   "z": 14,
+   "rot": 0
+  },
+  {
+   "t": "bench",
+   "x": 10,
+   "z": 12,
+   "rot": 0
+  },
+  {
+   "t": "bench",
+   "x": 19,
+   "z": 13,
+   "rot": 0
+  },
+  {
+   "t": "bench",
+   "x": 30,
+   "z": 12,
+   "rot": 0
+  },
+  {
+   "t": "bench",
+   "x": 37,
+   "z": 12,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 20,
+   "z": 11,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 29,
+   "z": 13,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 45,
+   "z": 13,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 2,
+   "z": 13,
+   "rot": 0
+  },
+  {
+   "t": "arch",
+   "x": 0,
+   "z": 12,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 3,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 9,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 15,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 21,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 27,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 33,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 39,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 45,
+   "z": 0,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 22,
+   "z": 27,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 24,
+   "z": 30,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 30,
+   "z": 26,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 37,
+   "z": 30,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 24,
+   "z": 33,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 29,
+   "z": 33,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 35,
+   "z": 33,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 41,
+   "z": 32,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 44,
+   "z": 33,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 47,
+   "z": 31,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 22,
+   "z": 34,
+   "rot": 0
+  },
+  {
+   "t": "tree",
+   "x": 48,
+   "z": 33,
+   "rot": 0
+  },
+  {
+   "t": "pond",
+   "x": 0,
+   "z": 0,
+   "rot": 0,
+   "rect": [
+    28,
+    29,
+    5,
+    3
+   ]
+  },
+  {
+   "t": "bench",
+   "x": 27,
+   "z": 29,
+   "rot": 90
+  },
+  {
+   "t": "bench",
+   "x": 30,
+   "z": 27,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 26,
+   "z": 25,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 27,
+   "z": 32,
+   "rot": 0
+  },
+  {
+   "t": "arenaField",
+   "x": 0,
+   "z": 0,
+   "rot": 0,
+   "rect": [
+    28,
+    38,
+    13,
+    5
+   ]
+  },
+  {
+   "t": "bleacher",
+   "x": 24,
+   "z": 36,
+   "rot": 0,
+   "renk": "#ff7a45"
+  },
+  {
+   "t": "bleacher",
+   "x": 44,
+   "z": 36,
+   "rot": 0,
+   "renk": "#4f8fd6"
+  },
+  {
+   "t": "scoreboard",
+   "x": 34,
+   "z": 36,
+   "rot": 0
+  },
+  {
+   "t": "podium",
+   "x": 34,
+   "z": 37,
+   "rot": 0
+  },
+  {
+   "t": "trophy",
+   "x": 37,
+   "z": 37,
+   "rot": 0
+  },
+  {
+   "t": "trophy",
+   "x": 31,
+   "z": 37,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 29,
+   "z": 36,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 39,
+   "z": 36,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 21,
+   "z": 42,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 47,
+   "z": 42,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 28,
+   "z": 42,
+   "rot": 0
+  },
+  {
+   "t": "lamp",
+   "x": 40,
+   "z": 42,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 22,
+   "z": 41,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 46,
+   "z": 41,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 22,
+   "z": 39,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 46,
+   "z": 39,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 24,
+   "z": 42,
+   "rot": 0
+  },
+  {
+   "t": "flowerbed",
+   "x": 44,
+   "z": 42,
+   "rot": 0
+  }
+ ],
+ "kapi_giris": [
+  [
+   0,
+   12
+  ],
+  [
+   0,
+   13
+  ]
+ ]
+}

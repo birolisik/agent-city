@@ -1,0 +1,25 @@
+{
+  "name": "agent-city",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 3D anime office where your Claude Code agents come to life. No install needed to run.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/server.test.mjs",
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "motion": "14.14.0",
+    "rolldown": "1.2.19",
+    "three": "0.187.0"
+  },
+  "overrides": {
+    "@rolldown/pluginutils": "1.1.1",
+    "@tybys/wasm-util": "0.10.4"
+  }
+}

@@ -1,0 +1,235 @@
+{
+ "gunaydin": [
+  "Günaydın!",
+  "Günaydın, herkese!",
+  "Selam, bugün enerjim yüksek!",
+  "Günaydın, önce bir kahve lazım.",
+  "Merhaba, yeni bir gün başlıyor!"
+ ],
+ "ceoCagir": [
+  "{asistan}, gelir misin? Yeni bir projemiz var.",
+  "{asistan}, bir dakika odama uğra.",
+  "{asistan}, acil konuşmamız gereken bir şey var."
+ ],
+ "ceoBrif": [
+  "Yeni projemiz: {proje}. Önceliği sende, ekibi sen yönlendir.",
+  "{proje} için hazırlıkları başlatalım. Görevleri dağıtıp bana haber ver.",
+  "Müşteri {proje} istiyor. Takvimi sıkı tutalım."
+ ],
+ "ceoBrifAcil": [
+  "Acil bir iş var: {proje}! Herkesi hemen sıraya al.",
+  "{proje} için vakit yok, her şeyi bırakıp buna odaklanalım!"
+ ],
+ "asistanKabul": [
+  "Anlaşıldı, hemen ekiple konuşuyorum.",
+  "Tamam efendim, görevleri dağıtıyorum.",
+  "Hemen planlıyorum, kısa sürede dönerim."
+ ],
+ "asistanDagit": [
+  "{isim}, '{gorev}' görevi sende. Yetişir mi?",
+  "{isim}, sıradaki iş: '{gorev}'. Sana güveniyorum.",
+  "{isim}, '{gorev}' için sen en uygunsun. Başlayabilir misin?"
+ ],
+ "asistanDagitAcil": [
+  "{isim}, '{gorev}' acil! Hemen başlar mısın?",
+  "{isim}, her şeyi bırak: '{gorev}' şimdi önceliğimiz."
+ ],
+ "calisanKabul": [
+  "Tamamdır, hemen başlıyorum!",
+  "Anlaşıldı, halledeceğim.",
+  "Güzel, üzerinde çalışırım.",
+  "Tamam, bu sabaha yetişir."
+ ],
+ "calisanBitti": [
+  "'{gorev}' bitti!",
+  "'{gorev}' hazır, teslim edebilirim.",
+  "Tamamladım: '{gorev}'."
+ ],
+ "asistanTeslim": [
+  "Teşekkürler {isim}, teslim aldım.",
+  "Harika iş {isim}, notumu aldım.",
+  "Süper {isim}, ilerliyoruz."
+ ],
+ "asistanRapor": [
+  "{proje} tamamlandı. Tüm görevler teslim edildi.",
+  "{proje} bitti efendim, ekip harika çalıştı."
+ ],
+ "ceoTebrik": [
+  "Harika iş çıkardınız, hepinize teşekkürler!",
+  "Mükemmel! Bu ekiple her şey mümkün.",
+  "Tebrikler ekip, bu başarı hepimizin!"
+ ],
+ "kutlama": [
+  "Yaşasın!",
+  "Harika!",
+  "Bravo ekip!",
+  "Başardık!"
+ ],
+ "retro": [
+  "Bu projede en iyi işleyen şey neydi?",
+  "Bir sonrakinde süreyi biraz daha iyi planlayalım.",
+  "Takım uyumu çok iyiydi.",
+  "Tasarım ve yazılım çok iyi anlaştı."
+ ],
+ "sikildim": [
+  "Sıkıldım... Biraz tenis oynasam mı?",
+  "Bu ekrana artık bakamıyorum, kortta görüşürüz!",
+  "Kafam doldu, bir set tenis iyi gelir."
+ ],
+ "davetTenis": [
+  "{isim}, tenise gelir misin?",
+  "{isim}, bir set oynayalım mı?",
+  "{isim}, kortta bir maç yapalım!"
+ ],
+ "davetMasaTenisi": [
+  "{isim}, masa tenisi oynayalım mı?",
+  "{isim}, bir el pinpon?"
+ ],
+ "davetKabul": [
+  "Olur, hemen geliyorum!",
+  "Neden olmasın, hadi!",
+  "Tam da ihtiyacım vardı!"
+ ],
+ "davetRed": [
+  "Şimdi olmaz, işim var.",
+  "Biraz sonra olur mu?",
+  "Teslimim yaklaştı, sonra!"
+ ],
+ "macBitti": [
+  "Güzel maçtı, rövanş var!",
+  "Yoruldum ama çok iyi geldi.",
+  "Bir sonraki sefer ben kazanacağım!"
+ ],
+ "ceoHavuz": [
+  "Biraz havuzda dinleneyim, bir şey olursa haber ver.",
+  "Kafamı toplamam lazım, havuza gidiyorum.",
+  "Öğleden sonra havuz keyfi!"
+ ],
+ "ceoDurum": [
+  "{asistan}, projenin durumu ne?",
+  "{asistan}, işler nasıl gidiyor?"
+ ],
+ "asistanDurum": [
+  "%{yuzde} tamamlandı, her şey yolunda.",
+  "%{yuzde} noktasındayız, ekip iyi gidiyor.",
+  "Şu an %{yuzde}, sorun yok efendim."
+ ],
+ "ceoTur": [
+  "Ekibin nasıl gittiğine bir bakayım.",
+  "Biraz ofiste dolaşıp herkese uğrayayım."
+ ],
+ "ceoTurSohbet": [
+  "İşler nasıl gidiyor?",
+  "Bir ihtiyacın var mı?",
+  "Harika gidiyorsunuz, devam!"
+ ],
+ "turCevap": [
+  "İyi gidiyor efendim, teşekkürler!",
+  "Planlandığı gibi, merak etmeyin.",
+  "Her şey yolunda!"
+ ],
+ "yemek": [
+  "Karnım acıktı, yemeğe gidiyorum.",
+  "Öğle arası, kafeye gidiyorum.",
+  "Yemek vakti!"
+ ],
+ "kahve": [
+  "Bir kahve alayım.",
+  "Kahve molası!",
+  "Enerjim düştü, kahveye gidiyorum."
+ ],
+ "spor": [
+  "Biraz spor iyi gelir.",
+  "Gym'e uğrayayım.",
+  "Kafamı boşaltmam lazım, spora gidiyorum."
+ ],
+ "yuzme": [
+  "Havuz zamanı!",
+  "Biraz yüzeyim, çok stresliyim.",
+  "Havuza gidiyorum, kimse beni aramasın."
+ ],
+ "gunSonu": [
+  "Bugünlük yeter, yarın görüşürüz!",
+  "İyi akşamlar herkese!",
+  "Yarın görüşürüz!"
+ ],
+ "sohbet": [
+  "Bu hafta hava çok güzel.",
+  "Dün akşamki maçı izledin mi?",
+  "Kafede yeni bir tatlı çıkmış.",
+  "Hafta sonu için planın var mı?",
+  "Şu yeni telefonu duydun mu?",
+  "Bugün çok verimli gidiyoruz."
+ ],
+ "sohbetCevap": [
+  "Aynen öyle!",
+  "Haklısın, katılıyorum.",
+  "Ha ha, çok doğru!",
+  "Bence de."
+ ],
+ "bosluk": [
+  "E-postalara bakıyorum.",
+  "Yeni fikirler düşünüyorum.",
+  "Biraz masayı toparlıyorum."
+ ],
+ "acilIptal": [
+  "Acil iş! Molayı bırakıyorum.",
+  "Kortu kapatıyorum, iş çağırıyor!",
+  "Acil durum, hemen dönüyorum!"
+ ],
+ "turnuvaBasla": [
+  "Arena hazır! Herkes tribüne, Yaratık Turnuvası başlıyor!",
+  "Bugün arenada şampiyon belli olacak, tribüne geçelim!",
+  "Turnuva zamanı! Zapluk ve Magmaka hazır."
+ ],
+ "turnuvaHazir": [
+  "Hadi {yaratik}, sen yaparsın!",
+  "{yaratik}, bu maçı bize getir!",
+  "Hazırım! Göster kendini {yaratik}!",
+  "Bu tur bizim, {yaratik}!"
+ ],
+ "turnuvaKazan": [
+  "Evet! Harika dövüştü!",
+  "Kazandık, çok iyiydi!",
+  "Bu maç bizimdi!"
+ ],
+ "turnuvaKaybet": [
+  "Olsun, güzel maçtı.",
+  "Bir dahaki sefere!",
+  "Ah, bir tık yetmedi."
+ ],
+ "turnuvaSeyirci": [
+  "Vay be, çok iyi vurdu!",
+  "Hadi hadi hadi!",
+  "Bu maç çok çekişmeli!",
+  "Şampiyon belli olacak gibi!",
+  "İnanılmaz hamle!"
+ ],
+ "turnuvaTebrik": [
+  "Tebrikler {isim}, şampiyon sensin!",
+  "Kupa senin {isim}, helal olsun!",
+  "{isim}, arenanın yeni şampiyonu!"
+ ],
+ "canliDagit": [
+  "{isim}, bu iş sende: {gorev}",
+  "{isim}, patron bunu istiyor: {gorev}",
+  "{isim}, havuz bitti. {gorev}"
+ ],
+ "canliTeslim": [
+  "Eline sağlık {isim}!",
+  "{isim}, teslim aldım. Kaçabilirsin."
+ ],
+ "canliBitti": [
+  "Bitti, ben kaçtım!",
+  "Teslim! Havuz beni bekler.",
+  "Oh, bitti."
+ ],
+ "canliRapor": [
+  "Efendim, iş tamam!",
+  "Efendim, hepsi bitti."
+ ],
+ "canliTebrik": [
+  "Harika! Ben havuza dönüyorum.",
+  "Süper, zaten biliyordum."
+ ]
+}

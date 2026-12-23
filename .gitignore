@@ -1,0 +1,7 @@
+node_modules/
+saves/*.json
+work/*
+!work/.gitkeep
+.claude/settings.local.json
+.env*
+*.log

@@ -1,0 +1,70 @@
+# Ajan Şehri 🏙️
+
+[English](README.md) · **Türkçe**
+
+Claude Code ajanlarının canlandığı 3D bir ofis. Claude Code'a bir iş yazıyorsun; asistan işi dağıtıyor, ilgili kişiler masasına koşuyor, geri kalanlar havuzda kalıyor.
+
+![Ajan Şehri](docs/screenshot.jpg)
+
+## Hızlı başlangıç
+
+[Node.js 18+](https://nodejs.org) ve kendi hesabınla [Claude Code](https://code.claude.com) gerekiyor. Başka bir şey kurmuyorsun.
+
+1. Bu repoyu indir (**Code → Download ZIP**) ya da klonla.
+2. Şehri aç: Windows'ta `start.bat` dosyasına çift tıkla ya da `node server.js` çalıştır. http://localhost:4747 adresinde açılır.
+3. **Aynı klasörü** Claude Code'da aç, sorarsa klasöre güven ve bir iş yaz. Örneğin:
+
+> Küçük bir kahveci için tek sayfalık web sitesi yapın. Tasarım, kod ve metin ekibi çalışsın.
+
+Claude Code'dan ilk bilgi gelince üstteki rozet yeşile döner. Yeni dosyalar `work/` klasörüne gelir.
+
+Claude Code yok mu? Rozete tıkla ya da http://localhost:4747/?demo adresini aç, ofisi simülasyon olarak izle.
+
+## Ekip
+
+| Departman | Kişiler |
+|---|---|
+| Yönetim | Alp Bey (CEO, havuzda), Elif (asistan, her şeyi o yönetiyor) |
+| Yazılım | Burak, Deniz, Ayşe, Ceren, Emre |
+| Tasarım | Selin, Kaan, Mert, İpek, Tuna |
+| Pazarlama | Zeynep, Can, Nehir, Oğuz, Lara |
+
+15 çalışanın her biri `.claude/agents/` klasöründe gerçek bir alt ajan. Ne yapacaklarını o dosyalardan değiştirebilirsin. Explore gibi başka ajanlar boştaki bir çalışanın yerine geçer.
+
+## Nasıl çalışıyor
+
+```
+Claude Code ──hook──▶ server.js (127.0.0.1:4747) ──canlı akış──▶ tarayıcıdaki 3D şehir
+```
+
+- `CLAUDE.md`, ana oturuma Elif rolünü verir ve yalnız gereken kişileri çağırmasını söyler.
+- `.claude/settings.json`, hook (Claude Code'un her adımda gönderdiği bildirim) olaylarını yerel sunucuya yollar. Şehir kapalıysa Claude Code çalışmaya devam eder.
+- Yürüyüş, sohbet, tenis ve havuz simülasyondur. Kimin, hangi işte çalıştığı ve ne zaman bitirdiği Claude Code'dan gelir.
+
+## Gizlilik
+
+- Sunucu yalnız kendi bilgisayarında çalışır, başka sitelerden gelen istekleri reddeder.
+- Hook olaylarının içinde yazdıkların ve dosya içerikleri de bulunur, yani bunlar yerel sunucuya ulaşır. Sunucu sayfaya yalnız ajanın adını, kısa iş başlığını ve araç türünü geçirir, gerisini atar. Hiçbirini kaydetmez.
+- Tarayıcı sesleri çevrimiçi olabilir. Bu yüzden iş başlığı geçen cümleler onlara gönderilmez, yalnız konuşma baloncuğunda görünür.
+- Claude Code ile yaptığın iş, her zamanki gibi kendi hesabınla Anthropic'e gider.
+
+## Bilmen gerekenler
+
+- **Kullanım:** her ajan senin Claude kotandan harcar. Bir iş genelde 1–4 kişi çağırır. Sonnet ile çalışırlar; istersen ajan dosyalarındaki `model` satırını değiştir.
+- **İzinler:** ajanlar senin normal Claude Code izin ayarlarına uyar.
+- **Dil:** şehrin arayüzü Türkçe.
+- **Port:** 4747'yi değiştirmek için `PORT` değişkenini ayarla ve `.claude/settings.json` içindeki adresleri güncelle.
+
+## Geliştirme
+
+```
+npm ci --ignore-scripts
+npm run build
+npm test
+```
+
+Kaynak kod `src/`, derlenmiş sayfa `dist/`, karakterler ve diyaloglar `config/` klasöründe.
+
+## Lisans
+
+[MIT](LICENSE). İçindeki kütüphaneler: [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md). Bağımsız bir projedir, Anthropic ile bağlantısı yoktur.

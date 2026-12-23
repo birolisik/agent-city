@@ -1,0 +1,23 @@
+{
+  "canli": true,
+  "oyun": {
+    "baslangicSaati": 9.6,
+    "dakikaPerSaniye": 2,
+    "geceHizlandirma": 14,
+    "tohum": 20261115,
+    "ceoHavuzda": true
+  },
+  "gorsel": {
+    "bloom": true,
+    "golge": true,
+    "cizgi": true
+  },
+  "ses": true,
+  "llm": {
+    "enabled": false,
+    "endpoint": "http://localhost:8000/v1/chat/completions",
+    "model": "model-adi",
+    "apiKeyEnv": "",
+    "timeoutMs": 6000
+  }
+}
