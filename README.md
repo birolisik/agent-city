@@ -76,6 +76,28 @@ Jobs started here are more limited than a normal Claude Code session:
 - One job runs at a time, for at most 20 minutes.
 - Only the city's own page can start a job. The page cannot turn the feature on; only `setup.mjs` can.
 
+## What to ask where
+
+| City chat | Claude Code, opened in this folder |
+|---|---|
+| Text, logos (SVG), web pages, design, plans: anything that only writes files | Making an MP4, installing programs, running tests or other commands |
+
+Commands are locked in the city chat on purpose: jobs there run without asking you for permission. In Claude Code your own permission settings apply, and the team still shows up in the city.
+
+### Optional: make videos
+
+The team can write a short animated scene as an HTML file from the city chat, for example "Prepare a 2-second HyperFrames intro in work/mini-video". To turn it into an MP4 you also need:
+
+- [Node.js 22.19+](https://nodejs.org)
+- [FFmpeg](https://ffmpeg.org/download.html)
+- [HyperFrames](https://github.com/heygen-com/hyperframes), a separate open-source tool that is not part of this repo
+
+Then open this folder in Claude Code and write:
+
+> Render the HyperFrames video in work/mini-video to MP4.
+
+Claude Code asks before it downloads HyperFrames. HyperFrames collects usage statistics by default; set `HYPERFRAMES_NO_TELEMETRY=1` to turn that off. You do not need any of this to use the city.
+
 ## Privacy
 
 - The server listens only on your own computer and refuses requests from other websites.

@@ -64,6 +64,28 @@ Buradan başlayan işler normal bir Claude Code oturumundan daha kısıtlıdır:
 - Aynı anda tek iş, en fazla 20 dakika çalışır.
 - İşi yalnız şehrin kendi sayfası başlatabilir. Sayfa bu özelliği açamaz, yalnız `setup.mjs` açabilir.
 
+## Hangi işi nereye yazmalı
+
+| Şehirdeki sohbet | Bu klasörde açılmış Claude Code |
+|---|---|
+| Metin, logo (SVG), web sayfası, tasarım, plan: yalnız dosya yazılan işler | MP4 hazırlama, program kurma, test ya da başka komut çalıştırma |
+
+Şehirdeki sohbette komutlar bilerek kilitli, çünkü oradaki işler sana izin sormadan yürür. Claude Code'da kendi izin ayarların geçerlidir ve ekip yine şehirde görünür.
+
+### İsteğe bağlı: video hazırlama
+
+Ekip, şehirdeki sohbetten kısa bir animasyon sahnesini HTML dosyası olarak yazabilir. Örneğin: "work/mini-video içine 2 saniyelik bir HyperFrames girişi hazırla". Bunu MP4'e çevirmek için şunlar da gerekir:
+
+- [Node.js 22.19+](https://nodejs.org)
+- [FFmpeg](https://ffmpeg.org/download.html)
+- [HyperFrames](https://github.com/heygen-com/hyperframes): bu repoya dahil olmayan, ayrı bir açık kaynak araç
+
+Sonra bu klasörü Claude Code'da aç ve şunu yaz:
+
+> work/mini-video içindeki HyperFrames videosunu MP4'e çevir.
+
+Claude Code, HyperFrames'i indirmeden önce sana sorar. HyperFrames varsayılan olarak kullanım istatistiği toplar; kapatmak için `HYPERFRAMES_NO_TELEMETRY=1` ayarla. Şehri kullanmak için bunların hiçbiri gerekmez.
+
 ## Gizlilik
 
 - Sunucu yalnız kendi bilgisayarında çalışır, başka sitelerden gelen istekleri reddeder.

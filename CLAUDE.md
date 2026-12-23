@@ -23,6 +23,9 @@ When the user asks to install or set up this repo ("bu repoyu kur", "install thi
 5. Start the city in the background with `node server.js`. It opens http://localhost:4747. If the port is in use, the city may already be running.
 6. Tell the user how to give the first job: open the `agent-city` folder as a **new** Claude Code session and trust it (agents and hooks load only there), or write in the city's chat if it is on. Mention `start.bat` or `node server.js` for next time.
 
+## Making videos
+A HyperFrames scene (`index.html` in a folder under `work/`) becomes an MP4 with `npx hyperframes render <folder> --output <file.mp4>`. It needs Node.js 22.19+ and FFmpeg. Ask the user before downloading HyperFrames, and set `HYPERFRAMES_NO_TELEMETRY=1`. This works only in a normal Claude Code session, not from the city chat.
+
 ## Team
 | Agent | Role | Good at |
 |---|---|---|
